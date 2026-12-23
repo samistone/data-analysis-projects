@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.env
+# raw data that is too large or private to publish
+*.jsonl
+*.parquet
+markets_all.json
+responses.csv
+market_log.csv

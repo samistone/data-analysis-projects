@@ -1,0 +1,3 @@
+method,holders_n,holders_mean,non_holders_n,non_holders_mean,t,p_value,mann_whitney_p
+blank scored 0 (2024 method),18,3.39,30,1.4,6.67,6.5e-08,1.7e-05
+blank left out (corrected),18,3.39,16,2.62,2.86,0.0091,0.011
